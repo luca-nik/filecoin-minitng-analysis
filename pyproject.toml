@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "filecoin-minting-analysis"
+version = "0.1.0"
+description = "Filecoin minting analysis"
+authors = ["Luca"]
+readme = "README.md"
+packages = [{ include = "filecoin_minting", from = "src" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pandas = "^2.2.3"
+numpy = "^2.1.3"
+
+[tool.poetry.scripts]
+analyze = "filecoin_minting.main:analyze"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
